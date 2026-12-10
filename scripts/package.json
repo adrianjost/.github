@@ -7,7 +7,7 @@
   "license": "MIT",
   "dependencies": {
     "fs-extra": "^11.4.1",
-    "js-yaml": "^5.5.0"
+    "js-yaml": "^5.5.1"
   },
   "scripts": {
     "start": "node ./generator.js"
